@@ -1,363 +1,307 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuvrajsinh Parmar | IT Project Manager</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yuvrajsinh Parmar - AI-Powered IT Project Manager. 5+ years delivering software projects with Agile expertise. Specialized in sprint management, risk mitigation, and stakeholder leadership.">
+  <meta name="keywords" content="Project Manager, Agile, Scrum, IT, AI-Powered PM, Sprint Management, JIRA, Mumbai">
+  <meta name="author" content="Yuvrajsinh Parmar">
+  <meta name="theme-color" content="#06070f">
+  <title>Yuvrajsinh Parmar — AI-Powered Project Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <span class="logo-text">Y</span>P
-            </div>
-            <div class="nav-menu">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#ai-pm" class="nav-link">Tech & Learning</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#education" class="nav-link">Education</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">
-                <span class="word">Yuvrajsinh</span>
-                <span class="word">Parmar</span>
-            </h1>
-            <p class="hero-subtitle">IT Project Manager | 5+ Years of Excellence in Agile Delivery</p>
-            <div class="hero-badges">
-                <span class="badge">Agile PM Expert</span>
-                <span class="badge">Scrum Master</span>
-                <span class="badge">Strategic Leader</span>
-            </div>
-            <button class="cta-button" onclick="window.location.href='mailto:yuviparmar07@gmail.com?subject=Project%20Inquiry'">Get In Touch</button>
-        </div>
-        <div class="hero-animation">
-            <div class="floating-cube"></div>
-            <div class="floating-cube"></div>
-            <div class="floating-cube"></div>
-        </div>
-    </section>
+<canvas id="particles-canvas" role="presentation"></canvas>
+<div class="aurora" role="presentation"><span></span><span></span><span></span></div>
+<div class="grid-bg" role="presentation"></div>
+<div id="cursor-glow" role="presentation"></div>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Results-driven IT Project Manager with 5+ years of experience leading end-to-end software development projects using Agile and Scrum methodologies. Skilled in project planning, stakeholder management, sprint execution, and cross-functional leadership to deliver high-quality digital solutions on time and within scope.</p>
-                    <p>Proven track record of driving continuous improvement, optimizing team performance, and aligning technology initiatives with business goals. Proficient in JIRA, Confluence, and Agile reporting metrics. Strong expertise in risk management, budget forecasting, and managing cross-functional teams across development, QA, UX, and DevOps domains.</p>
-                    <div class="stats">
-                        <div class="stat-item">
-                            <span class="stat-number">20+</span>
-                            <span class="stat-label">Projects Delivered</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">5+</span>
-                            <span class="stat-label">Years Experience</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">98%</span>
-                            <span class="stat-label">Client Satisfaction</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image">
-                    <div class="profile-placeholder">
-                        <i class="fas fa-user"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- NAV -->
+<nav role="navigation" aria-label="Main">
+  <div class="nav-logo">YP ✦</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#ai">AI & PM</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+    <span class="nav-badge" aria-label="AI-Powered Project Manager">AI-POWERED PM</span>
+  </div>
+</nav>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Project Manager</h3>
-                        <p class="company">BookIT Digital Technologies Pvt. Ltd. | JUN 2024 - Present</p>
-                        <ul class="achievements">
-                            <li>Led end-to-end Agile project delivery, managing initiatives from planning to production</li>
-                            <li>Partnered with Business Analyst and Client to define goals and transform requirements into actionable user stories</li>
-                            <li>Planned and tracked sprints using Agile KPIs: velocity, cycle time, and burndown charts</li>
-                            <li>Facilitated Agile ceremonies to maintain transparency, focus, and accountability across teams</li>
-                            <li>Managed cross-functional collaboration among development, QA, UX, and DevOps teams</li>
-                            <li>Prepared and managed project budgets ensuring cost efficiency and resource optimization</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>IT Project Manager</h3>
-                        <p class="company">K Digital Curry | DEC 2023 - APR 2024</p>
-                        <ul class="achievements">
-                            <li>Developed comprehensive project plans including scope, schedule, and resource allocation</li>
-                            <li>Maintained sprint planning, daily scrum, and sprint backlogs with cross-functional teams</li>
-                            <li>Communicated with stakeholders including clients, senior management, and team members</li>
-                            <li>Identified potential risks and developed strategies to minimize project delays</li>
-                            <li>Monitored project progress and reported key performance indicators to stakeholders</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <h3>Project Coordinator</h3>
-                        <p class="company">MindCraft Software Pvt. Ltd. | APR 2023 - DEC 2023</p>
-                        <ul class="achievements">
-                            <li>Coordinated project schedules, resources, assets, and information across teams</li>
-                            <li>Created daily plans and assigned tasks based on team capacity</li>
-                            <li>Monitored project progress and managed issues that arose during execution</li>
-                            <li>Coordinated with cross-functional teams regarding server access and technical issues</li>
-                            <li>Acted as point of contact communicating project status to all participants</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- HERO -->
+<div class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-dot" aria-hidden="true"></div>
+      <span class="eyebrow-text">IT Project Manager</span>
+      <div class="eyebrow-sep" aria-hidden="true"></div>
+      <span class="eyebrow-loc">Mumbai, India</span>
+    </div>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Key Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-tasks"></i>
-                    </div>
-                    <h3>Agile Sprint Management</h3>
-                    <p>Orchestrated Agile sprint execution across multiple projects, maintaining consistent velocity and improving team productivity through effective scrum ceremonies and process optimization.</p>
-                    <div class="project-tags">
-                        <span>Agile</span>
-                        <span>Scrum</span>
-                        <span>JIRA</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <h3>Project Performance Analytics</h3>
-                    <p>Developed comprehensive dashboards and KPI tracking systems using JIRA and Confluence to provide real-time visibility on project health, team velocity, and delivery metrics.</p>
-                    <div class="project-tags">
-                        <span>Metrics</span>
-                        <span>Analytics</span>
-                        <span>Reporting</span>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-handshake"></i>
-                    </div>
-                    <h3>Stakeholder Management</h3>
-                    <p>Successfully managed complex stakeholder relationships across multiple projects, ensuring alignment between business objectives and technical delivery while maintaining 98% client satisfaction.</p>
-                    <div class="project-tags">
-                        <span>Leadership</span>
-                        <span>Communication</span>
-                        <span>Strategy</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <h1 class="hero-name">
+      <span class="first">Yuvrajsinh</span>
+      <span class="last">Parmar</span>
+    </h1>
 
-    <!-- AI & PM Section -->
-    <section id="ai-pm" class="ai-pm-section">
-        <div class="container">
-            <h2 class="section-title">AI, Tech & Continuous Learning</h2>
-            <p class="section-subtitle">Expanding Expertise Beyond Traditional Project Management</p>
-            <div class="ai-grid">
-                <div class="ai-card">
-                    <div class="ai-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Agile Metrics & Analytics</h3>
-                    <p>Leveraging data-driven insights and Agile KPIs to forecast project timelines, track velocity trends, and predict team capacity with accuracy.</p>
-                    <div class="learning-badge">Expert Level</div>
-                </div>
-                <div class="ai-card">
-                    <div class="ai-icon">
-                        <i class="fas fa-tasks"></i>
-                    </div>
-                    <h3>Workflow Automation</h3>
-                    <p>Exploring process automation and DevOps practices including Docker and Kubernetes to streamline repetitive PM tasks and improve efficiency. Background in Jr. DevOps engineering.</p>
-                    <div class="learning-badge">Currently Learning</div>
-                </div>
-                <div class="ai-card">
-                    <div class="ai-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Python & Programming</h3>
-                    <p>Gaining programming fundamentals in Python to build custom PM tools, automate data analysis, and develop better technical understanding for cross-functional collaboration.</p>
-                    <div class="learning-badge">Currently Learning</div>
-                </div>
-                <div class="ai-card">
-                    <div class="ai-icon">
-                        <i class="fas fa-laptop"></i>
-                    </div>
-                    <h3>Tech Stack Integration</h3>
-                    <p>Actively exploring how emerging technologies and system administration knowledge can enhance project management, infrastructure planning, and resource optimization.</p>
-                    <div class="learning-badge">Currently Learning</div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="hero-title" id="hero-title" role="status" aria-live="polite"></div>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Skills & Competencies</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Project Management</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Agile</span>
-                        <span class="skill-tag">Scrum</span>
-                        <span class="skill-tag">Kanban</span>
-                        <span class="skill-tag">Risk Management</span>
-                        <span class="skill-tag">Release Management</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">JIRA</span>
-                        <span class="skill-tag">Confluence</span>
-                        <span class="skill-tag">Excel</span>
-                        <span class="skill-tag">Azure DevOps</span>
-                        <span class="skill-tag">Agile Reporting</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Leadership & Strategy</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Stakeholder Management</span>
-                        <span class="skill-tag">Leadership</span>
-                        <span class="skill-tag">Strategic Planning</span>
-                        <span class="skill-tag">Critical Thinking</span>
-                        <span class="skill-tag">Budget Forecasting</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Languages</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">English</span>
-                        <span class="skill-tag">Hindi</span>
-                        <span class="skill-tag">Gujarati</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <p class="hero-tagline">
+      Driving <strong>on-time, high-quality software delivery</strong> through Agile leadership, stakeholder alignment, and sprint excellence — now integrating <strong>AI tools</strong> to forecast risks and accelerate decisions.
+    </p>
 
-    <!-- Education & Certifications Section -->
-    <section id="education" class="education">
-        <div class="container">
-            <h2 class="section-title">Education & Certifications</h2>
-            <div class="education-grid">
-                <div class="education-card">
-                    <div class="education-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3>Master of Business Administration (MBA)</h3>
-                    <p class="institution">NMIMS University, Mumbai</p>
-                    <p class="duration">JUN 2022 - JUN 2024</p>
-                    <p class="description">Advanced studies in business management with focus on strategic planning and organizational leadership.</p>
-                </div>
-                <div class="education-card">
-                    <div class="education-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3>Master of Computer Applications (MCA)</h3>
-                    <p class="institution">DIUS & DSIMC, VNSG University, Valsad</p>
-                    <p class="duration">JUL 2014 - MAY 2017</p>
-                    <p class="description">Comprehensive computer science education with specialization in software development and system administration.</p>
-                </div>
-                <div class="education-card">
-                    <div class="education-icon">
-                        <i class="fas fa-award"></i>
-                    </div>
-                    <h3>Certificate of Client Appreciation</h3>
-                    <p class="institution">BookIT Digital Technologies Pvt. Ltd.</p>
-                    <p class="duration">FEB 2025</p>
-                    <p class="description">Outstanding Contribution - Recognition for exceptional project delivery and client satisfaction.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="hero-pills" role="list">
+      <span class="pill ai" role="listitem">✦ AI-Powered PM</span>
+      <span class="pill agile" role="listitem">Agile / Scrum</span>
+      <span class="pill" role="listitem">Stakeholder Management</span>
+      <span class="pill" role="listitem">Risk &amp; Release Management</span>
+      <span class="pill" role="listitem">JIRA · Confluence</span>
+      <span class="pill" role="listitem">Budget &amp; Forecasting</span>
+    </div>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>Email</h3>
-                            <p>yuviparmar07@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h3>Phone</h3>
-                            <p>+91 9638932506</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h3>Location</h3>
-                            <p>Mumbai, Maharashtra</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/yuvrajsinh-parmar-project-manager" class="social-link" title="LinkedIn" target="_blank">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="mailto:yuviparmar07@gmail.com" class="social-link" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="tel:+919638932506" class="social-link" title="WhatsApp">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="hero-cta">
+      <a href="#experience" class="btn btn-primary"><span>View Experience →</span></a>
+      <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+    </div>
+  </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Yuvrajsinh Parmar. All rights reserved. Designed & Built with <span class="heart">❤</span></p>
-        </div>
-    </footer>
+  <div class="hero-stats" aria-label="Key Statistics">
+    <div class="stat-item">
+      <div class="stat-num" data-target="5" data-suffix="+">5+</div>
+      <div class="stat-label">YRS EXPERIENCE</div>
+    </div>
+    <div class="stat-sep" aria-hidden="true"></div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="4" data-suffix="">4</div>
+      <div class="stat-label">COMPANIES</div>
+    </div>
+    <div class="stat-sep" aria-hidden="true"></div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="2" data-suffix="">2</div>
+      <div class="stat-label">MASTER'S DEG</div>
+    </div>
+  </div>
+</div>
 
-    <script src="script.js"></script>
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-title">
+  <div class="section-header">
+    <span class="section-num" aria-hidden="true">01</span>
+    <h2 class="section-title" id="about-title">About</h2>
+    <div class="section-line" aria-hidden="true"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>I'm a <strong>results-driven IT Project Manager</strong> with 5+ years of experience delivering complex software projects end-to-end. My work lives at the intersection of people, process, and product.</p>
+      <p>I specialise in <strong>Agile and Scrum delivery</strong> — from backlog grooming and sprint planning to release management and stakeholder reporting. I translate business goals into executable roadmaps and keep cross-functional teams aligned, accountable, and moving.</p>
+      <p>Whether managing budgets, mitigating risks, or facilitating retrospectives, I bring <strong>structure without bureaucracy</strong> and pace without compromising quality — delivered consistently across startups and established IT firms.</p>
+      <div class="highlight-box">
+        <div class="hb-label">Currently Exploring</div>
+        <p>How AI — LLMs, predictive analytics, and intelligent automation — can supercharge project planning, risk detection, and sprint velocity. Making PM smarter, not just faster.</p>
+      </div>
+    </div>
+    <div>
+      <div class="skills-group-title">Project Management</div>
+      <div class="skills-cloud" role="list">
+        <span class="skill-tag" role="listitem">Agile / Scrum / Kanban</span>
+        <span class="skill-tag" role="listitem">Sprint Planning &amp; Execution</span>
+        <span class="skill-tag" role="listitem">Backlog Prioritisation</span>
+        <span class="skill-tag" role="listitem">Release Management</span>
+        <span class="skill-tag" role="listitem">Risk Management</span>
+        <span class="skill-tag" role="listitem">Stakeholder Communication</span>
+        <span class="skill-tag" role="listitem">Budget &amp; Forecasting</span>
+        <span class="skill-tag" role="listitem">Resource Allocation</span>
+        <span class="skill-tag" role="listitem">Cross-functional Leadership</span>
+        <span class="skill-tag" role="listitem">Velocity &amp; Burndown KPIs</span>
+        <span class="skill-tag" role="listitem">User Story Mapping</span>
+        <span class="skill-tag" role="listitem">Post-Implementation Review</span>
+      </div>
+      <div class="skills-group-title">Tools &amp; Reporting</div>
+      <div class="skills-cloud" role="list">
+        <span class="skill-tag" role="listitem">JIRA</span>
+        <span class="skill-tag" role="listitem">Confluence</span>
+        <span class="skill-tag" role="listitem">MS Excel (Reporting)</span>
+        <span class="skill-tag" role="listitem">Agile KPI Dashboards</span>
+        <span class="skill-tag" role="listitem">Sprint Summaries</span>
+        <span class="skill-tag" role="listitem">Release Notes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" aria-labelledby="exp-title">
+  <div class="section-header">
+    <span class="section-num" aria-hidden="true">02</span>
+    <h2 class="section-title" id="exp-title">Experience</h2>
+    <div class="section-line" aria-hidden="true"></div>
+  </div>
+  <div class="timeline" role="list">
+
+    <div class="timeline-item" role="listitem">
+      <div class="tl-dot" aria-hidden="true"></div>
+      <div class="tl-meta">
+        <span class="tl-date">JUN 2024 — PRESENT</span>
+        <span class="tl-badge">● CURRENT</span>
+        <span class="tl-award">🏆 Client Award Feb 2025</span>
+      </div>
+      <div class="tl-company">BookIT Digital Technologies Pvt. Ltd.</div>
+      <div class="tl-role">PROJECT MANAGER · Mumbai</div>
+      <ul class="tl-bullets">
+        <li>Led end-to-end Agile project delivery from planning to production, ensuring timely, high-quality outcomes.</li>
+        <li>Partnered with Business Analysts and clients to define goals, prioritise backlogs, and transform requirements into actionable user stories.</li>
+        <li>Tracked sprints using Agile KPIs — velocity, cycle time, and burndown charts — for full delivery visibility.</li>
+        <li>Managed budgets, resource allocation, and financial performance tracking against planned forecasts.</li>
+        <li>Coordinated cross-functional teams (dev, QA, UX, DevOps) for integrated, scalable delivery.</li>
+        <li>Maintained detailed documentation including sprint summaries, release notes, and post-implementation reviews.</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item" role="listitem">
+      <div class="tl-dot blue" aria-hidden="true"></div>
+      <div class="tl-meta">
+        <span class="tl-date">DEC 2023 — APR 2024</span>
+      </div>
+      <div class="tl-company">K DigitalCurry</div>
+      <div class="tl-role">IT PROJECT MANAGER · Mumbai</div>
+      <ul class="tl-bullets">
+        <li>Developed project plans covering scope, schedule, and resources for successful delivery.</li>
+        <li>Facilitated daily scrums and sprint planning sessions with cross-functional teams.</li>
+        <li>Identified risks early and developed mitigation strategies to minimise project delays.</li>
+        <li>Reported KPIs and milestones to senior management and clients regularly.</li>
+        <li>Managed changes to scope, schedule, or resources — assessing impacts and adjusting plans accordingly.</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item" role="listitem">
+      <div class="tl-dot past" aria-hidden="true"></div>
+      <div class="tl-meta">
+        <span class="tl-date">APR 2023 — DEC 2023</span>
+      </div>
+      <div class="tl-company">MindCraft Software Pvt. Ltd.</div>
+      <div class="tl-role">PROJECT COORDINATOR · Mumbai</div>
+      <ul class="tl-bullets">
+        <li>Coordinated project schedules, resources, assets, and information across teams.</li>
+        <li>Acted as central point of contact for project status communication to all participants.</li>
+        <li>Assigned tasks to internal teams and assisted with schedule management.</li>
+        <li>Monitored and tracked project progress, handling issues as they arose.</li>
+        <li>Maintained comprehensive project documentation, plans, and reports in Excel.</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item" role="listitem">
+      <div class="tl-dot past" aria-hidden="true"></div>
+      <div class="tl-meta">
+        <span class="tl-date">NOV 2020 — NOV 2022</span>
+      </div>
+      <div class="tl-company">BosLeo Technology Pvt. Ltd.</div>
+      <div class="tl-role">PRODUCT MANAGER · Valsad</div>
+      <ul class="tl-bullets">
+        <li>Conducted market research and requirements gathering to improve product quality and define unique features.</li>
+        <li>Managed the full product lifecycle using Agile methodologies, Scrum framework, and Kanban boards.</li>
+        <li>Led sprint planning, daily scrums, and sprint backlog management with cross-functional teams.</li>
+        <li>Coordinated feature planning, module design, and acceptance testing against defined requirements.</li>
+        <li>Maintained project documentation and assisted in scheduling tasks across the team.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- AI SECTION -->
+<div class="ai-wrapper" id="ai" aria-labelledby="ai-title">
+  <div class="ai-inner">
+    <div class="ai-header">
+      <div class="ai-tag">✦ New Frontier</div>
+      <h2 id="ai-title">AI-Powered<br><span class="grad">Project Management</span></h2>
+      <p>Beyond traditional PM — harnessing Artificial Intelligence to transform planning, prediction, and delivery. Smarter decisions, faster cycles, proactive outcomes.</p>
+    </div>
+    <div class="ai-cards" role="list">
+      <div class="ai-card" role="listitem">
+        <div class="ai-card-top">
+          <div class="ai-icon" aria-hidden="true">🔍</div>
+          <div class="ai-card-title">AI-Powered Risk Detection</div>
+        </div>
+        <div class="ai-card-desc">Using predictive models to identify sprint blockers and project risks before they escalate — shifting from reactive to truly proactive management.</div>
+      </div>
+      <div class="ai-card" role="listitem">
+        <div class="ai-card-top">
+          <div class="ai-icon" aria-hidden="true">📊</div>
+          <div class="ai-card-title">Intelligent Reporting</div>
+        </div>
+        <div class="ai-card-desc">Leveraging LLMs and automation to generate stakeholder updates, sprint summaries, and status reports — dramatically reducing manual overhead.</div>
+      </div>
+      <div class="ai-card" role="listitem">
+        <div class="ai-card-top">
+          <div class="ai-icon" aria-hidden="true">⚡</div>
+          <div class="ai-card-title">Velocity Forecasting</div>
+        </div>
+        <div class="ai-card-desc">Applying AI analytics to historical sprint data to better predict team capacity, delivery timelines, and optimal resource allocation.</div>
+      </div>
+    </div>
+    <div class="ai-note">
+      <span class="ai-note-label">💡 Why AI-Powered?</span>
+      <div class="ai-note-div" aria-hidden="true"></div>
+      <p>The term <strong>AI-Powered Project Manager</strong> means a human PM who harnesses AI as a force-multiplier. The intelligence is yours — AI amplifies your speed, foresight, and precision.</p>
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<section id="education" aria-labelledby="edu-title">
+  <div class="section-header">
+    <span class="section-num" aria-hidden="true">03</span>
+    <h2 class="section-title" id="edu-title">Education</h2>
+    <div class="section-line" aria-hidden="true"></div>
+  </div>
+  <div class="edu-grid" role="list">
+    <div class="edu-card" role="listitem">
+      <div class="edu-yr">JUN 2022 — JUN 2024</div>
+      <div class="edu-deg">Master of Business Administration</div>
+      <div class="edu-sch">NMIMS University, Mumbai</div>
+    </div>
+    <div class="edu-card" role="listitem">
+      <div class="edu-yr">JUN 2017 — MAY 2020</div>
+      <div class="edu-deg">Master of Computer Application</div>
+      <div class="edu-sch">NMIMS University, Mumbai</div>
+    </div>
+    <div class="edu-card" role="listitem">
+      <div class="edu-yr">JUL 2014 — MAY 2017</div>
+      <div class="edu-deg">Bachelor of Computer Application</div>
+      <div class="edu-sch">DUIAS &amp; DSIMC, VNSGU University, Valsad</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-wrap" id="contact" role="region" aria-labelledby="contact-title">
+  <div class="contact-inner">
+    <div class="contact-tag">✦ Get in Touch</div>
+    <h2 id="contact-title">Let's <span class="grad">Connect</span></h2>
+    <p>Open to opportunities, AI × PM collaborations, and conversations about the future of intelligent project delivery.</p>
+    <div class="contact-links">
+      <a class="contact-chip" href="tel:+919638932506" aria-label="Call +91 96389 32506">📞 +91 96389 32506</a>
+      <a class="contact-chip" href="mailto:yuviparmar07@gmail.com" aria-label="Email yuviparmar07@gmail.com">✉ yuviparmar07@gmail.com</a>
+      <a class="contact-chip" href="https://www.linkedin.com/in/yuvrajsinh-parmar-project-manager" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">in LinkedIn</a>
+      <span class="contact-chip" aria-label="Location: Mumbai, Maharashtra">📍 Mumbai, Maharashtra</span>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <span>&copy; 2025 Yuvrajsinh Parmar</span>
+  <div class="footer-status">
+    <div class="status-dot" aria-hidden="true"></div>
+    <span>Open to Opportunities</span>
+  </div>
+  <span>AI-Powered Project Manager · Mumbai, India</span>
+</footer>
+
+<script src="script.js" defer></script>
 </body>
 </html>
